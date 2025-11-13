@@ -1,0 +1,13 @@
+@import "tailwindcss";
+.pic img{
+    @apply
+    md:h-45
+    rounded-[20px]
+    md:mb-4
+    md:mr-10
+    h-40
+    md:pl-0
+    pl-2
+    md:pb-0
+    pb-2
+}
